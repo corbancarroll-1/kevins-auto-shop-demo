@@ -11,7 +11,7 @@ Demo website concept for **Kevin's Auto Shop**, 40217 Industrial Park Cir, Georg
 Friendly and trust-first: Young Serif + Manrope, cool paper, navy, workshop orange. "A note from Kevin" card.
 
 ## Photos
-None yet (Chrome went offline). The note card is a `PHOTO SLOT`; the Google Maps listing has 3 photos.
+All 3 from the public Google Maps listing (storefront, sign, street view). The sign says "Foreign & Domestic, VW Specialist", now on the site.
 
 ## To confirm (marked * on the site)
 - The "note from Kevin" wording; 15+ years; brakes, suspension, A/C, electrical, pre-purchase inspections; a landmark for the unit.

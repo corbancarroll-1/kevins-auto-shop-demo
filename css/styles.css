@@ -158,3 +158,11 @@ h3{font-size:1.4rem;line-height:1.15}
   .wall{grid-template-columns:1fr}.wall .big{grid-row:auto}
 }
 @media (max-width:560px){.rep-list{grid-template-columns:1fr}}
+
+.shots{padding:clamp(3rem,6vw,4.5rem) 0 0}
+.shots-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:1.25rem}
+.shots figure,.street{margin:0}
+.shots img{width:100%;height:clamp(240px,30vw,400px);object-fit:cover;border-radius:20px}
+.street{grid-column:1/-1;order:3}.street img{width:100%;border-radius:20px;max-height:360px;object-fit:cover}
+@media (max-width:600px){.shots-grid{grid-template-columns:1fr}}
+.shots figure:nth-child(2) img{object-fit:contain;background:#fff;border:1px solid var(--line)}
